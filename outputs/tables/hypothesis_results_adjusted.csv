@@ -1,0 +1,6 @@
+Hypothesis,Test,Statistic,P_value,Significant_0.05,FDR_Adjusted_P,FDR_Significant
+UK vs non-UK AOV,Welch t-test,-8.294203933651584,1.7984405315585268e-16,True,4.496101328896317e-16,True
+Weekend vs weekday order value,Mann-Whitney U,18045649.0,2.4728301394641435e-09,True,4.1213835657735724e-09,True
+Repeat vs one-time AOV,Welch t-test,0.1596054993475724,0.8732044790532068,False,0.9687141849780605,False
+Product count vs revenue,Spearman correlation,0.5537431975269389,0.0,True,0.0,True
+Region vs repeat status,Chi-square,0.001538287427358927,0.9687141849780605,False,0.9687141849780605,False
